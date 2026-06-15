@@ -1,0 +1,18 @@
+uid: ip-000020
+upstream_repository: https://github.com/openecos-projects/riscv32imac-core
+upstream_owner: openecos-projects
+upstream_author: OpenECOS project contributors
+upstream_ref: ref/正在开发的IP.docx
+upstream_ref_type: planning-document
+upstream_commit: null
+local_source_snapshot: 2026-06-15 docx extraction
+local_source_project: internal IP development list
+silicon_validated: false
+mirrored_at: 2026-06-15
+mirror_policy: metadata-only
+sync_policy: none
+notes:
+  - This file records metadata provenance for catalog review.
+  - Current local entry comes from ref/正在开发的IP.docx.
+  - Source document says the IP is under verification and preparing for tapeout validation.
+  - Do not run automated upstream synchronization from this repository.
